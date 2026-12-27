@@ -1,0 +1,60 @@
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+whisper_vad/
+nmt_env/
+
+# Model checkpoints, weights & caches
+*.pt
+*.pth
+*.pth.tar
+*.bin
+*.safetensors
+*.pkl
+cache/
+.cache/
+ASR_ckpt/
+finetune_whisper/ASR_ckpt/
+openai_model/
+asr_infer/openai_model/
+asr_work_/
+asr_infer/asr_work_/
+results_epoch/
+output/
+nmt/SceneSegmentation-SCRL/SceneSeg/output/
+*.zip
+
+# Datasets, media & generated pipeline outputs
+s2t_merged/
+finetune_whisper/s2t_merged/
+nmt/data/scenes_infer/
+nmt/movies/
+pipeline/
+*.parquet
+*.wav
+*.mp3
+*.mp4
+*.mkv
+*.srt
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
